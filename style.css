@@ -1,0 +1,85 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+}
+
+.container{
+    width: 300px;
+    margin: 50px auto;
+    padding: 10px;
+    background-color: #eee;
+}
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 5px;
+}
+h3{
+    font-size: 20px;
+    font-weight: normal;
+
+}
+section{
+    background-color: white;
+    margin: 5px 0;
+    padding: 5px;
+}
+input:checked + label {
+    color: rgb(27, 81, 197);
+}
+label {
+    font-size: 1.2rem;
+
+}
+.answer{
+    padding: 8px;
+}
+.answers-area{
+    border-bottom: 2px solid #eee;
+
+}
+.quiz-area{
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+button{
+    margin: 10px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    padding: 5px;
+    color: white;
+    background-color: rgb(27, 81, 197);
+    border: none;
+    border-radius: 6px;
+    width: 100px;
+    cursor: pointer;
+}
+.bullets .spans span {
+    width: 20px;
+    height: 20px;
+    background-color: #ccc;
+    margin-right: 5px;
+    border-radius: 50%;
+}
+.bullets .spans span.on {
+    background-color: rgb(27, 81, 197);
+}
+.spans{
+    display: flex;
+}
+.bullets{
+    min-width: 50px;
+    min-height: 40px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
